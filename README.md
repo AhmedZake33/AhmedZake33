@@ -21,6 +21,14 @@ Years, taken from the repositories below: Laravel since 2018 (5.4 then, 12 now),
 - **[getAride](https://github.com/AhmedZake33/getAride)**: ride-sharing app on Laravel 5.4, built 2018 to 2021. Trip search between states, driver rates, in-app chat, notifications and maps.
 - **[RealTimePost-Commentsand-RoomChat](https://github.com/AhmedZake33/RealTimePost-Commentsand-RoomChat)**: realtime demo on Laravel 8. Posts and comments, room chat, private messages over self-hosted websockets.
 
+## Work
+
+**EMS, university management system** (private, built on a company account).
+One system that runs a university from application to graduation: admissions, enrolment, exams, grades, tuition and quality control. I joined as a senior full-stack developer and later became team lead, and I built most of the admissions, finance and enrolment modules.
+
+**NAQAAE, education quality assurance** (private, built on a company account).
+A quality-assurance system for universities and schools, for the National Authority for Quality Assurance and Accreditation of Education. Senior full-stack developer.
+
 ## Contact
 
 - Email: ahmed.zake333@gmail.com
